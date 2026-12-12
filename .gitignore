@@ -1,0 +1,27 @@
+
+# Python virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Frontend dependencies
+node_modules/
+frontend/node_modules/
+
+# Build files
+frontend/dist/
+dist/
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Editor files
+.vscode/
+
+# Operating system files
+.DS_Store
+Thumbs.db

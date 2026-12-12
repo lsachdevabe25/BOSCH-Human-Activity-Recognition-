@@ -1,0 +1,55 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-[#0B0F17] text-slate-100 font-sans antialiased;
+  }
+}
+
+/* Custom Scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #0B0F17;
+}
+::-webkit-scrollbar-thumb {
+  background: #1F293D;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #E2001A;
+}
+
+/* Glassmorphism & Industrial Glow */
+.industrial-card {
+  background: linear-gradient(135deg, rgba(18, 24, 36, 0.95) 0%, rgba(14, 18, 28, 0.85) 100%);
+  border: 1px solid #1F293D;
+  box-shadow: 0 4px 20px -2px rgba(0, 0, 0, 0.5);
+  backdrop-filter: blur(12px);
+}
+
+.industrial-card-hover {
+  transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.industrial-card-hover:hover {
+  border-color: #2F3E5C;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 30px -4px rgba(0, 0, 0, 0.6);
+}
+
+.glow-bosch {
+  box-shadow: 0 0 25px -5px rgba(226, 0, 26, 0.4);
+}
+
+.glow-blue {
+  box-shadow: 0 0 25px -5px rgba(0, 142, 207, 0.3);
+}
+
+.glow-emerald {
+  box-shadow: 0 0 25px -5px rgba(16, 185, 129, 0.3);
+}
+
